@@ -16,7 +16,8 @@ clinical-protocol-generator/
 ├── api/
 │   ├── __init__.py
 │   └── main.py                  # FastAPI gateway
-├── .env                         # Environment variables
+├── .env.example                 # Example environment configuration
+├── .gitignore                   # Ignore local files and secrets
 ├── requirements.txt
 └── README.md
 ```
@@ -59,11 +60,21 @@ clinical-protocol-generator/
 
 ## Setup Instructions
 
-### 1. Create `.env` file
+### 1. Create `.env` file from the example
+Copy `.env.example` to `.env` and fill in your own credentials.
+
+```bash
+copy .env.example .env
+```
+
+Then edit `.env` and replace placeholder values:
+
 ```env
 OPENAI_API_KEY=your_openai_api_key_here
-MODEL_ID_GPT5=gpt-4
+MODEL_ID_GPT5=gpt-5-2025-08-07
 ```
+
+> Do not commit `.env` to Git. This project includes `.gitignore` to exclude local secrets and virtual environments.
 
 ### 2. Install Dependencies
 ```bash
@@ -214,3 +225,7 @@ docker run -p 8037:8037 --env-file .env protocol-generator
 - No hardcoded credentials
 - Input validation via Pydantic
 - HTTPS for production deployments
+
+## License
+
+This project is released under the MIT License. See `LICENSE` for full terms.
