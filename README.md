@@ -18,6 +18,9 @@ clinical-protocol-generator/
 │   └── main.py                  # FastAPI gateway
 ├── .env.example                 # Example environment configuration
 ├── .gitignore                   # Ignore local files and secrets
+├── CONTRIBUTING.md              # Contribution guidelines
+├── LICENSE                      # MIT license
+├── RELEASE_CHECKLIST.md         # Release preparation checklist
 ├── requirements.txt
 └── README.md
 ```
@@ -229,3 +232,7 @@ docker run -p 8037:8037 --env-file .env protocol-generator
 ## License
 
 This project is released under the MIT License. See `LICENSE` for full terms.
+
+## Contributing
+
+We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to contribute to this project.
